@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/fit-app/static/css/main.5f6d3e7d.css",
+    "main.js": "/fit-app/static/js/main.04fdac1c.js",
+    "static/js/453.97343b9c.chunk.js": "/fit-app/static/js/453.97343b9c.chunk.js",
+    "index.html": "/fit-app/index.html",
+    "main.5f6d3e7d.css.map": "/fit-app/static/css/main.5f6d3e7d.css.map",
+    "main.04fdac1c.js.map": "/fit-app/static/js/main.04fdac1c.js.map",
+    "453.97343b9c.chunk.js.map": "/fit-app/static/js/453.97343b9c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5f6d3e7d.css",
+    "static/js/main.04fdac1c.js"
+  ]
+}
